@@ -13,12 +13,14 @@
 
 * This gives off the space theme that I want, with the texture of outer space around the ship, though not the platforms.
 
-![image](https://github.com/user-attachments/assets/17f16b7a-0e0d-46ea-8717-ecf8098b5af6)
+<img src = "https://github.com/user-attachments/assets/17f16b7a-0e0d-46ea-8717-ecf8098b5af6" width = 100>
 
 * This has some of the more alien architecture that I want from a quake map, though the textures are not all right.
 
 # Breakdown
-
+![Spaceship](https://github.com/user-attachments/assets/74d17c99-720c-4e35-81ae-3f64374e5992)
+* Want the walls to be symmetrical with that indent going into to them.
+* Want barred windows like shown in the image
 
 # Mood board
 
