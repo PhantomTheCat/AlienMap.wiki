@@ -33,34 +33,35 @@ Space / Outside Windows:
 
 
 # Narrowing Down
-_**Then, I asked myself some questions about the space to help solidify my vision:**_
+**Then, I asked myself some questions about the space to help solidify my vision:**
 
-**1. Where is this place in the world?**
+
+_**1. Where is this place in the world?**_
 
 * This is occurring in an alien space ship in outer space near Earth.
 
 
-**2. What happened here recently?**
+_**2. What happened here recently?**_
 
 * The player was abducted from Earth and just woke up in an empty operational room, managing to escape their restraints.
 
 
-**3. What is about to happen?**
+_**3. What is about to happen?**_
 
 * The player is trying to escape by activating the controls at the helm to allow them to get into an escape pod.
 
 
-**4. What should the player be on the lookout for?**
+_**4. What should the player be on the lookout for?**_
 
 * Hostile aliens looking to kill or recapture them.
 
 
-**5. What rooms do this area normally contain?**
+_**5. What rooms do this area normally contain?**_
 
 * There are operational rooms for researching on abducted patients, barracks/rooms of sleeping for the aliens connected to bathrooms, a control helm, a food processor station (kitchen), and an engine room.
 
 
-**6. How do people interact with this location before the player arrives?**
+_**6. How do people interact with this location before the player arrives?**_
 
 * The aliens rest in their barracks while most of them prepare research on humans in the operational rooms. The aliens also maintain the ship with engineers from the engine and pilots in the control helm room. 
 
