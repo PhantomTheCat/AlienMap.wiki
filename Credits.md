@@ -1,5 +1,5 @@
 # Textures
-Got WAD Files from [here](https://www.quaddicted.com/files/wads/)!
+Got WAD Files for textures from [here](https://www.quaddicted.com/files/wads/)!
 
 * Malice ([malice.zip](https://www.quaddicted.com/files/wads/malice.zip))
 * GD Times ([tex-qfraggel_gt_wad.zip](https://www.quaddicted.com/files/wads/tex-qfraggel_gt_wad.zip))
