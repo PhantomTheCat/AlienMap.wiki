@@ -1,6 +1,7 @@
 Here's my Bubble Diagram that I made with the theme in mind! Following this, you can see the descriptions of the different areas.
 
-![Alien Map Bubble Diagram](https://github.com/user-attachments/assets/2ef7c2a2-a9be-42ac-99f8-14468fbe25a2)
+![Alien Map Bubble Diagram](https://github.com/user-attachments/assets/352753dd-0bf6-434a-b893-747040f7d821)
+
 
 # 1. Operating Room
 ## Narrative
