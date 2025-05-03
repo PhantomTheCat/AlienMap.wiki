@@ -3,13 +3,13 @@ On this page I am documenting my playtests to see what I can iterate and improve
 # Playtest 1
 **April 30th, 2025**
 
-## Results Snapshot:
+## Results Snapshot
 
 ![image](https://github.com/user-attachments/assets/4a004794-6d14-444d-a531-3a3f3eb86f7b)
 ![image](https://github.com/user-attachments/assets/beb9feda-a661-49b9-ab3a-92d957d536f8)
 ![image](https://github.com/user-attachments/assets/54b89fca-7aac-49d0-a9d9-4b57ef263d6d)
 
-## Takeaways:
+## Takeaways
 * Overall enjoyment was relatively high
 * Play testers had greatly varied experiences with difficulty 
 * Noted during the playtests that many of the difficulty spikes were caused by the engine room and boss room
