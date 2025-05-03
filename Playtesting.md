@@ -1,0 +1,19 @@
+On this page I am documenting my playtests to see what I can iterate and improve. The stats shown here are from my feedback forms that I gave to my play testers.
+
+# Playtest 1
+**April 30th, 2025**
+
+## Results Snapshot:
+
+![image](https://github.com/user-attachments/assets/4a004794-6d14-444d-a531-3a3f3eb86f7b)
+![image](https://github.com/user-attachments/assets/beb9feda-a661-49b9-ab3a-92d957d536f8)
+![image](https://github.com/user-attachments/assets/54b89fca-7aac-49d0-a9d9-4b57ef263d6d)
+
+## Takeaways:
+* Overall enjoyment was relatively high
+* Play testers had greatly varied experiences with difficulty 
+* Noted during the playtests that many of the difficulty spikes were caused by the engine room and boss room
+* Some of play testers said they felt they lacked ammo or health packs to replenish their supply.
+* Around 3/4 of players noted they felt lost from getting to the Engine room from the Cafeteria (Need to make the path more clear, maybe a route directly there through the ceiling?)
+
+
