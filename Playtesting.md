@@ -23,6 +23,8 @@ On this page I am documenting my playtests to see what I can iterate and improve
 
 ## Results Snapshot
 ![image](https://github.com/user-attachments/assets/2ebccd8f-4d0b-4502-9b6a-b870bf6fe163)
+![image](https://github.com/user-attachments/assets/faf1b016-8a37-4c81-ad83-1536e9f4d4b8)
+
 
 
 ## Takeaways
