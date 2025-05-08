@@ -22,6 +22,7 @@ On this page I am documenting my playtests to see what I can iterate and improve
 **May 7th, 2025**
 
 ## Results Snapshot
+![image](https://github.com/user-attachments/assets/2ebccd8f-4d0b-4502-9b6a-b870bf6fe163)
 
 
 ## Takeaways
