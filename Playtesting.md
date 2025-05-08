@@ -21,7 +21,7 @@ On this page I am documenting my playtests to see what I can iterate and improve
 # Playtest 2 - 5.7.2025
 **May 7th, 2025**
 
-Did a second playtest to see where I could iterate and improve in the level.
+Did a second playtest to see where I could iterate and improve in the level, and to also gauge my progress
 
 ## Results Snapshot
 ![image](https://github.com/user-attachments/assets/2ebccd8f-4d0b-4502-9b6a-b870bf6fe163)
