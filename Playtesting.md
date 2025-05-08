@@ -23,7 +23,12 @@ On this page I am documenting my playtests to see what I can iterate and improve
 
 ## Results Snapshot
 
-## Takeaways
 
+## Takeaways
+* Players feel like they lack weapons/firepower with the increase in enemies.
+* Player's sense of navigation has improved significantly with the new vent area.
+* Player's are now comfortable with amount of health packs
+* Boss monster may still be a little too difficult.
+* Players feel like the map is more balanced than before.
 
 
