@@ -17,3 +17,13 @@ On this page I am documenting my playtests to see what I can iterate and improve
 * Around 3/4 of players noted they felt lost from getting to the Engine room from the Cafeteria (Need to make the path more clear, maybe a route directly there through the ceiling?)
 
 
+
+# Playtest 2 - 5.7.2025
+**May 7th, 2025**
+
+## Results Snapshot
+
+## Takeaways
+
+
+
