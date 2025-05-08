@@ -21,6 +21,8 @@ On this page I am documenting my playtests to see what I can iterate and improve
 # Playtest 2 - 5.7.2025
 **May 7th, 2025**
 
+Did a second playtest to see where I could iterate and improve in the level.
+
 ## Results Snapshot
 ![image](https://github.com/user-attachments/assets/2ebccd8f-4d0b-4502-9b6a-b870bf6fe163)
 ![image](https://github.com/user-attachments/assets/faf1b016-8a37-4c81-ad83-1536e9f4d4b8)
@@ -28,10 +30,10 @@ On this page I am documenting my playtests to see what I can iterate and improve
 
 
 ## Takeaways
-* Players feel like they lack weapons/firepower with the increase in enemies.
+* Players feel like they lack weapons/firepower with the increase in enemies. (Add more ammo and maybe more weapons)
 * Player's sense of navigation has improved significantly with the new vent area.
 * Player's are now comfortable with amount of health packs
-* Boss monster may still be a little too difficult.
+* Boss monster may still be a little too difficult. (Possibly replace boss monster)
 * Players feel like the map is more balanced than before.
 
 
