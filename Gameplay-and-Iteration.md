@@ -7,7 +7,7 @@ Over the course of designing this quake map, I've went through a couple of itera
 
 ![image](https://github.com/user-attachments/assets/dcf77979-6fc6-42b2-8fa5-6efbdbbee3e0)
 
-2.) Engine Room Combat
+**2.) Engine Room Combat**
 * In my earliest playtests, players found the engine room to be way too hard, mainly because they felt they lacked ammo and a way to strike back
 * After reading about the doorway problem, I realized that they didn't have enough footholds into the room, so I added more cover spots that can be used to take advantage of the room.
 
