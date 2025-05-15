@@ -3,4 +3,7 @@
 
 
 # Description
+I finished my map, including the layout, gameplay, lighting, and textures. I currently have the build as a release on the GitHub, which can be found in my releases and is what my walkthrough video above is based off of!
+
+**Link to Release:** https://github.com/PhantomTheCat/AlienMap/releases/tag/v1.0.0
 
